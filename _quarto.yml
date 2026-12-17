@@ -7,14 +7,22 @@ book:
   cover-image: images/libro-2023-portada.png
   repo-url: https://github.com/scr-ungrd/investigaciones-grd-2023
   repo-actions: [source, issue]
-  sidebar:
-    logo: media/UNGRD-Horizontal.png
-    tools:
+  # Barra superior institucional (azul UNGRD, mismo modelo de los demás sitios SCR)
+  navbar:
+    logo: images/logo-ungrd-blanco.svg
+    logo-alt: "UNGRD - Unidad Nacional para la Gestión del Riesgo de Desastres"
+    title: "Investigaciones en GRD 2023"
+    background: "#222d5d"
+    foreground: "#ffffff"
+    pinned: true
+    right:
       - icon: diagram-3-fill
         href: "https://scr-ungrd.github.io/hub/"
         aria-label: "HUB SCR — portal de proyectos"
         target: _blank
         rel: noopener noreferrer
+  sidebar:
+    logo: media/UNGRD-Horizontal.png
   chapters:
     - index.qmd
     - 00-01-presentacion.qmd
@@ -59,7 +67,9 @@ format:
     theme: 
       - lumen
       - theme.scss
-    css: custom.css
+    css:
+      - custom.css
+      - navbar-scr.css
     toc: true
     toc-depth: 4
     toc-expand: true

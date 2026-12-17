@@ -1,0 +1,5 @@
+/* Barra superior institucional SCR-UNGRD (mismo modelo de los demás sitios) */
+.navbar { border-bottom: 3px solid #ffd100; }
+.navbar-brand img { height: 38px; max-height: 38px; width: auto; }
+.navbar-title { font-weight: 600; }
+.navbar .nav-link:hover, .navbar .nav-link:focus { color: #ffd100 !important; }
